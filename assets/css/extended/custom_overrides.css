@@ -1,0 +1,24 @@
+/* --- Dark mode readability for publication venues --- */
+.dark .pub-entry .venue,
+.dark .archive-entry .venue {
+    color: #93c5fd;
+}
+
+/* --- Show compact profile photo above intro on mobile --- */
+@media screen and (max-width: 600px) {
+    .home-info .row {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+    }
+
+    .home-info .profile-img {
+        display: block;
+        margin: 0 0 14px 0;
+    }
+
+    .home-info .profile-img img {
+        width: 96px;
+        height: 96px;
+        object-fit: cover;
+    }
+}

@@ -73,7 +73,7 @@ params:
   socialIcons:
     - name: cv
       url: "/files/Joohyeok_Kim_CV.pdf"
-      title: "Download CV (PDF)"
+      title: "View CV (PDF)"
       label: "CV"
     - name: github
       url: "https://github.com/kyyle2114"

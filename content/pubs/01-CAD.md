@@ -1,10 +1,9 @@
 ---
 title: "CAD: Memory Efficient Convolutional Adapter for Segment Anything"
 date: 2024-09-24
-venue: 
+venue: arXiv Preprint
 authors:
   - name: <strong>Joohyeok Kim</strong>
-    home: "#"
   - name: Joonhyeon Song
   - name: Seohwan Yun
     home: https://scholar.google.co.kr/citations?user=rB-Pz0sAAAAJ&hl=en

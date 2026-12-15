@@ -4,7 +4,6 @@ date: 2026-06-19
 venue: 29th International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI 2026)
 authors:
   - name: <strong>Joohyeok Kim</strong>
-    home: "#"
   - name: Taejin Jeong
     home: https://starforTJ.github.io/
   - name: Jinyeong Kim
@@ -15,7 +14,7 @@ selected: true
 arxiv: https://arxiv.org/abs/2606.21156
 code: https://github.com/Kyyle2114/CAMMST
 cover:
-  image: imgs/cammst.png
+  image: imgs/cammst.webp
 summary:
   Adaptively selects contiguous, bio-salient genetic anchors to infer whole-slide gene expression, achieving strong accuracy with as little as 10% transcriptomic coverage.
 ---

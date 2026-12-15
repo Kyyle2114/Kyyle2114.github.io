@@ -8,7 +8,7 @@
     {{- $label := cond (and $isCv (eq $rawLabel "")) "CV" $rawLabel }}
     {{- $hasLabel := ne $label "" }}
     <a href="{{ $href }}"
-        {{- if $isCv }} download rel="noopener"{{- else if not $isMailto }} target="_blank" rel="noopener noreferrer me"{{- else }} rel="me"{{- end }}
+        {{- if $isCv }} target="_blank" rel="noopener noreferrer"{{- else if not $isMailto }} target="_blank" rel="noopener noreferrer me"{{- else }} rel="me"{{- end }}
         {{- if $hasLabel }} class="social-icon-with-label"{{- end }}
         title="{{ (.title | default .name) | title }}">
         {{- if $isCv }}

@@ -6,7 +6,6 @@ authors:
   - name: Taejin Jeong*
     home: https://starforTJ.github.io/
   - name: <strong>Joohyeok Kim</strong>*
-    home: "#"
   - name: Jinyeong Kim
     home: https://rubato-yeong.github.io/
   - name: Chanyoung Kim
@@ -17,7 +16,7 @@ selected: true
 arxiv: https://arxiv.org/abs/2603.25247
 code: https://github.com/starforTJ/FEAST
 cover:
-  image: imgs/feast.png
+  image: imgs/feast.webp
 summary:
   Models tissue as a fully connected graph with negative-aware attention for excitatory and inhibitory gene interactions, paired with off-grid sampling to preserve inter-spot context.
 ---

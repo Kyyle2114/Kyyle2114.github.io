@@ -6,7 +6,6 @@ authors:
   - name: Taejin Jeong
     home: https://starforTJ.github.io/
   - name: <strong>Joohyeok Kim</strong>
-    home: "#"
   - name: Jaehoon Joo
     home: https://scholar.google.co.kr/citations?user=KjkaLH8AAAAJ&hl=en
   - name: Seong Jae Hwang
@@ -15,7 +14,7 @@ selected: true
 arxiv: https://arxiv.org/abs/2503.18642
 code: https://github.com/starforTJ/V-ViT
 cover:
-  image: imgs/v_vit.png
+  image: imgs/v_vit.webp
 summary:
   Fuses binocular fundus images and systemic metadata with an MC-dropout voting system, mitigating diagnostic subjectivity and overconfidence in clinical predictions.
 ---
