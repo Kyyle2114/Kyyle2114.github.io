@@ -17,5 +17,5 @@ code: https://github.com/Kyyle2114/CAMMST
 cover:
   image: imgs/cammst.png
 summary:
-  CAMMST, a contrastive multi-modal masked autoencoder that adaptively selects genetic anchors to predict whole-slide gene expression from partial transcriptomic coverage.
+  Adaptively selects contiguous, bio-salient genetic anchors to infer whole-slide gene expression, achieving strong accuracy with as little as 10% transcriptomic coverage.
 ---

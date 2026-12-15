@@ -19,5 +19,5 @@ code: https://github.com/starforTJ/FEAST
 cover:
   image: imgs/feast.png
 summary:
-  FEAST, an attention-based framework that models the tissue as a fully connected graph, enabling the consideration of all pairwise interactions for spatial transcriptomics. 
+  Models tissue as a fully connected graph with negative-aware attention for excitatory and inhibitory gene interactions, paired with off-grid sampling to preserve inter-spot context.
 ---

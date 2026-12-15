@@ -16,5 +16,5 @@ selected: false
 arxiv: https://arxiv.org/abs/2409.15889
 code: https://github.com/Kyyle2114/Convolutional-Adapter-for-Segment-Anything
 summary:
-  CAD, a memory-efficient parallel convolutional adapter architecture for Segment Anything.
+  Connects a convolutional adapter in parallel with SAM's frozen encoder to skip encoder backpropagation, cutting GPU memory usage by more than half.
 ---

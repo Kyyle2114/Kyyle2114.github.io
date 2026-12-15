@@ -17,5 +17,5 @@ code: https://github.com/starforTJ/V-ViT
 cover:
   image: imgs/v_vit.png
 summary:
-  V-ViT, a novel framework that enhances calibration by incorporating glaucoma-specific characteristics. 
+  Fuses binocular fundus images and systemic metadata with an MC-dropout voting system, mitigating diagnostic subjectivity and overconfidence in clinical predictions.
 ---

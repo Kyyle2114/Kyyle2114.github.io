@@ -21,5 +21,5 @@ code: https://github.com/rubato-yeong/RRM
 cover:
   image: imgs/rpm.png
 summary:
-  Systematically analyzing 6.6K ViT features across all layers, extracted via sparse autoencoders.
+  Systematically analyzes 6.6K sparse autoencoder features across all ViT layers and builds faithful, human-scale circuits. These circuits further enable practical debiasing of spurious correlations.
 ---
