@@ -4,6 +4,10 @@ pagination:
   pagerSize: 20
 theme: PaperMod
 
+services:
+  googleAnalytics:
+    id: G-3RDHS7YKRY
+
 enableRobotsTXT: true
 buildDrafts: false
 buildFuture: false
