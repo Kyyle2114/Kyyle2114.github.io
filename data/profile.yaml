@@ -1,0 +1,71 @@
+experience:
+  - org: LG AI Research — Bio Intelligence Lab
+    url: https://www.lgresearch.ai/ourwork/research?tab=PG
+    location: Seoul, South Korea
+    roles:
+      - title: Spatial Transcriptomics Research Engineer Intern
+        date: Jun 2026 – Present
+        desc: Working on computational pathology and spatial transcriptomics.
+
+  - org: Yonsei University — Medical Imaging and Computer Vision (MICV) Lab
+    url: https://micv.yonsei.ac.kr/home
+    location: Seoul, South Korea
+    roles:
+      - title: "Graduate Researcher (Advisor: Prof. Seong Jae Hwang)"
+        date: Jan 2025 – Present
+        desc: Research on computer vision, medical image analysis, spatial transcriptomics, and mechanistic interpretability.
+
+  - org: Kwangwoon University — AI as a Service (AIaaS) Lab
+    location: Seoul, South Korea
+    roles:
+      - title: "Undergraduate Researcher (Advisor: Prof. Sangmin Lee)"
+        date: Jun 2023 – Dec 2024
+        desc: Research on parameter-efficient fine-tuning and weakly supervised histopathology segmentation with Segment Anything.
+
+  - org: QI LAB (Start-up)
+    location: Seoul, South Korea
+    roles:
+      - title: AI Developer
+        date: Mar 2024 – Sep 2024
+        desc: Selected for the Campus Town startup support program, receiving office space and funding for patent filing and product development.
+
+education:
+  - org: Yonsei University
+    location: Seoul, South Korea
+    roles:
+      - title: M.S. in Artificial Intelligence
+        date: Sep 2025 – Present
+        desc: "Advisor: Prof. Seong Jae Hwang (MICV Lab)"
+
+  - org: Kwangwoon University
+    location: Seoul, South Korea
+    roles:
+      - title: B.S. in Data Science, School of Information Convergence
+        date: Mar 2018 – Feb 2025
+        desc: "Valedictorian (Rank: 1/54) · GPA: 4.42 / 4.5"
+
+patents:
+  - title: Apparatus and method for weakly supervised semantic segmentation framework of image and computer-readable recording medium including the same
+    meta: "Inventor · KR Application No. 10-2024-0117533"
+    date: Aug 2024
+
+awards:
+  - title: 2nd Prize, KW-ACE (KwangWoon AI Convergence Expo) Graduation Project Exhibition
+    meta: Kwangwoon University
+    date: "2024"
+  - title: Dean's List
+    meta: Kwangwoon University
+    date: "2019 Spring, 2022 Fall"
+
+scholarships:
+  - title: Full-Tuition Academic Scholarship
+    meta: Kwangwoon University
+    date: "2019 Spring & Fall, 2023 Spring & Fall"
+  - title: Half-Tuition & Quarter-Tuition Academic Scholarships
+    meta: Kwangwoon University
+    date: "2018 Fall, 2022 Spring & Fall"
+
+extracurricular:
+  - title: LG Aimers (2nd & 4th) — Team Leader
+    meta: Data hackathons organized by LG AI Research; led data analysis and model development.
+    date: "Jan 2023, Jan 2024"

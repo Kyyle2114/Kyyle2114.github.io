@@ -1,0 +1,33 @@
+<ul class="exp-list">
+{{- range . }}
+  <li class="exp-item">
+    <div class="exp-header">
+      <span class="exp-org">
+        {{- if .url -}}
+          <a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .org }}</a>
+        {{- else -}}
+          {{ .org }}
+        {{- end -}}
+      </span>
+      {{- if .location }}
+      <span class="exp-loc">{{ .location }}</span>
+      {{- end }}
+    </div>
+    <ul class="exp-roles{{ if gt (len .roles) 1 }} multi{{ end }}">
+      {{- range .roles }}
+      <li class="exp-role">
+        <div class="exp-role-row">
+          <span class="exp-title">{{ .title }}</span>
+          {{- if .date }}
+          <span class="exp-date">{{ .date }}</span>
+          {{- end }}
+        </div>
+        {{- if .desc }}
+        <p class="exp-desc">{{ .desc }}</p>
+        {{- end }}
+      </li>
+      {{- end }}
+    </ul>
+  </li>
+{{- end }}
+</ul>

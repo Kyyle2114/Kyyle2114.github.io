@@ -22,3 +22,252 @@
         object-fit: cover;
     }
 }
+
+/* --- Home & Experience shared section headers --- */
+.first-entry.home-info {
+    min-height: auto;
+    margin-bottom: 0;
+}
+
+.home-section {
+    margin-top: 2.2rem;
+}
+
+.home-info + .home-section {
+    margin-top: calc(2.2rem - 10px);
+}
+
+.home-section-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-bottom: 0.45rem;
+    margin-bottom: 0.9rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.home-section-header h3 {
+    font-size: 1.32rem;
+    font-weight: 700;
+    margin: 0;
+    color: var(--primary);
+}
+
+.section-more-link {
+    font-size: 0.85rem;
+    color: var(--secondary);
+    white-space: nowrap;
+    transition: color 0.15s ease;
+}
+
+.section-more-link:hover {
+    color: var(--primary);
+    text-decoration: underline;
+}
+
+/* --- News list --- */
+.news-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+}
+
+.news-item {
+    display: flex;
+    align-items: baseline;
+    gap: 0.65rem;
+    font-size: 0.94rem;
+    line-height: 1.55;
+    color: var(--content);
+}
+
+.news-date {
+    flex: 0 0 5.6rem;
+    font-weight: 600;
+    font-size: 0.86rem;
+    color: var(--primary);
+    font-variant-numeric: tabular-nums;
+}
+
+.news-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.news-highlight {
+    color: #d94e3b;
+    font-weight: 600;
+}
+
+.dark .news-highlight {
+    color: #ff8a75;
+}
+
+/* --- Experience & Education timeline --- */
+.exp-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.exp-item {
+    padding: 0.65rem 0;
+    border-bottom: 1px dashed var(--border);
+}
+
+.exp-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0.2rem;
+}
+
+.exp-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.15rem 0.75rem;
+}
+
+.exp-org {
+    font-weight: 600;
+    font-size: 0.97rem;
+    color: var(--primary);
+}
+
+.exp-org a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.exp-org a:hover {
+    text-decoration: underline;
+}
+
+.exp-loc {
+    font-size: 0.82rem;
+    color: var(--secondary);
+}
+
+.exp-roles {
+    list-style: none;
+    padding: 0;
+    margin: 0.32rem 0 0;
+}
+
+.exp-role {
+    position: relative;
+    padding-left: 1.1rem;
+    padding-bottom: 0.3rem;
+}
+
+.exp-role:last-child {
+    padding-bottom: 0;
+}
+
+.exp-role::before {
+    content: "";
+    position: absolute;
+    left: 2px;
+    top: 0.5rem;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: midnightblue;
+}
+
+.dark .exp-role::before {
+    background: #93c5fd;
+}
+
+.exp-roles.multi .exp-role:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: 1.05rem;
+    bottom: -0.25rem;
+    width: 1px;
+    background: var(--border);
+}
+
+.exp-role-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.15rem 0.75rem;
+}
+
+.exp-title {
+    font-size: 0.91rem;
+    font-weight: 500;
+    color: var(--content);
+}
+
+.exp-date {
+    font-size: 0.82rem;
+    color: var(--secondary);
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
+.exp-desc {
+    font-size: 0.86rem;
+    color: var(--secondary);
+    margin: 0.2rem 0 0;
+    line-height: 1.48;
+}
+
+/* --- Dedicated Experience page sections --- */
+.exp-page-section {
+    margin-top: 1.9rem;
+}
+
+.page-header + .exp-page-section {
+    margin-top: 0.6rem;
+}
+
+.cv-simple-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.cv-simple-item {
+    padding: 0.6rem 0;
+    border-bottom: 1px dashed var(--border);
+}
+
+.cv-simple-item:last-child {
+    border-bottom: none;
+}
+
+.cv-simple-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.2rem 1rem;
+}
+
+.cv-simple-title {
+    font-size: 0.93rem;
+    font-weight: 500;
+    color: var(--primary);
+    flex: 1;
+    min-width: 220px;
+}
+
+@media screen and (max-width: 600px) {
+    .news-date {
+        flex: 0 0 5.1rem;
+        font-size: 0.82rem;
+    }
+
+    .news-item {
+        font-size: 0.9rem;
+    }
+}

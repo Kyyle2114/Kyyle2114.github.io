@@ -1,0 +1,106 @@
+{{- define "main" }}
+
+<header class="page-header">
+  <h1>{{ .Title }}</h1>
+  {{- if .Description }}
+  <div class="post-description">
+    {{ .Description }}
+  </div>
+  {{- end }}
+</header>
+
+{{- with hugo.Data.profile }}
+  {{- with .experience }}
+  <section class="exp-page-section">
+    <div class="home-section-header">
+      <h3>Research &amp; Industry Experience</h3>
+    </div>
+    {{- partial "timeline_items.html" . }}
+  </section>
+  {{- end }}
+
+  {{- with .education }}
+  <section class="exp-page-section">
+    <div class="home-section-header">
+      <h3>Education</h3>
+    </div>
+    {{- partial "timeline_items.html" . }}
+  </section>
+  {{- end }}
+
+  {{- with .patents }}
+  <section class="exp-page-section">
+    <div class="home-section-header">
+      <h3>Patents</h3>
+    </div>
+    <ul class="cv-simple-list">
+      {{- range . }}
+      <li class="cv-simple-item">
+        <div class="cv-simple-row">
+          <span class="cv-simple-title">{{ .title }}</span>
+          <span class="exp-date">{{ .date }}</span>
+        </div>
+        {{- if .meta }}
+        <div class="exp-desc">{{ .meta }}</div>
+        {{- end }}
+      </li>
+      {{- end }}
+    </ul>
+  </section>
+  {{- end }}
+
+  {{- if or .awards .scholarships }}
+  <section class="exp-page-section">
+    <div class="home-section-header">
+      <h3>Honors, Awards &amp; Scholarships</h3>
+    </div>
+    <ul class="cv-simple-list">
+      {{- range .awards }}
+      <li class="cv-simple-item">
+        <div class="cv-simple-row">
+          <span class="cv-simple-title">{{ .title }}</span>
+          <span class="exp-date">{{ .date }}</span>
+        </div>
+        {{- if .meta }}
+        <div class="exp-desc">{{ .meta }}</div>
+        {{- end }}
+      </li>
+      {{- end }}
+      {{- range .scholarships }}
+      <li class="cv-simple-item">
+        <div class="cv-simple-row">
+          <span class="cv-simple-title">{{ .title }}</span>
+          <span class="exp-date">{{ .date }}</span>
+        </div>
+        {{- if .meta }}
+        <div class="exp-desc">{{ .meta }}</div>
+        {{- end }}
+      </li>
+      {{- end }}
+    </ul>
+  </section>
+  {{- end }}
+
+  {{- with .extracurricular }}
+  <section class="exp-page-section">
+    <div class="home-section-header">
+      <h3>Extracurricular Activities</h3>
+    </div>
+    <ul class="cv-simple-list">
+      {{- range . }}
+      <li class="cv-simple-item">
+        <div class="cv-simple-row">
+          <span class="cv-simple-title">{{ .title }}</span>
+          <span class="exp-date">{{ .date }}</span>
+        </div>
+        {{- if .meta }}
+        <div class="exp-desc">{{ .meta }}</div>
+        {{- end }}
+      </li>
+      {{- end }}
+    </ul>
+  </section>
+  {{- end }}
+{{- end }}
+
+{{- end }}
