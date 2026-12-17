@@ -1,7 +1,7 @@
 ---
 title: "FEAST: Fully Connected Expressive Attention for Spatial Transcriptomics"
 date: 2026-02-21
-venue: The IEEE/CVF Conference on Computer Vision and Pattern Recognition 2026 (CVPR 2026)
+venue: "The IEEE/CVF Conference on Computer Vision and Pattern Recognition 2026<span class='venue-break'></span>(CVPR 2026)"
 authors:
   - name: Taejin Jeong*
     home: https://starforTJ.github.io/

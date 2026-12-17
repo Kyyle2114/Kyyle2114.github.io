@@ -1,7 +1,40 @@
+:root {
+    --main-width: 880px;
+}
+
 /* --- Dark mode readability for publication venues --- */
 .dark .pub-entry .venue,
 .dark .archive-entry .venue {
     color: #93c5fd;
+}
+
+.pub-note {
+    font-size: 0.84rem;
+    font-style: italic;
+    color: var(--secondary);
+    margin: 0.2rem 0 0.25rem;
+}
+
+.venue-break::before {
+    content: " ";
+}
+
+.pub-entry .venue-break::before {
+    content: "\A";
+    white-space: pre;
+}
+
+.pub-legend {
+    font-size: 0.78rem;
+    font-weight: 400;
+    color: var(--secondary);
+    margin-left: 0.35rem;
+}
+
+.pub-legend-block {
+    font-size: 0.82rem;
+    color: var(--secondary);
+    margin-top: 0.3rem;
 }
 
 /* --- Show compact profile photo above intro on mobile --- */

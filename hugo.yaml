@@ -60,9 +60,9 @@ params:
     Content: |
       I am a second-year master’s student at Yonsei University, advised by Prof. [Seong Jae Hwang](https://micv.yonsei.ac.kr/seongjae) at [MICV (Medical Imaging and Computer Vision) Lab](https://micv.yonsei.ac.kr/home). 
       
-      My research interests lie in computer vision, medical image analysis, and efficient AI.
+      My research interests lie in computer vision and medical AI, with a particular focus on computational pathology and spatial transcriptomics.
 
-      I am currently a research intern at [LG AI Research](https://www.lgresearch.ai/)’s [Bio Intelligence Lab](https://www.lgresearch.ai/ourwork/research?tab=PG), where I work on computational pathology and spatial transcriptomics.
+      I am currently a research intern at [LG AI Research](https://www.lgresearch.ai/)’s [Bio Intelligence Lab](https://www.lgresearch.ai/ourwork/research?tab=PG), where I work on predicting spatial gene expression from histology images.
 
       **Contact:** [kyyle2114@yonsei.ac.kr](mailto:kyyle2114@yonsei.ac.kr)
     imageUrl: "imgs/profile.jpg"

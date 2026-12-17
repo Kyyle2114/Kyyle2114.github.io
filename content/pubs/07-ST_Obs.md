@@ -1,7 +1,8 @@
 ---
 title: "Every Gene Count Has a Platform and a Slide: Measurement-Aware Observation Model for H&E-to-Spatial-Transcriptomics Prediction"
 date: 2026-12-17
-venue: International Conference on Learning Representations (ICLR 2027)
+venue: The Fifteenth International Conference on Learning Representations (ICLR 2027)
+note: Work done during an internship at LG AI Research
 authors:
   - name: <strong>Joohyeok Kim</strong>
   - name: Soyeon Park

@@ -29,9 +29,9 @@
   <div class="home-section-header">
     {{- if site.Params.ShowOnlySelectedPubs }}
     {{- $pubs = where $pubs "Params.selected" true }}
-    <h3>Selected Publications</h3>
+    <h3>Selected Publications <span class="pub-legend">(* equal contribution)</span></h3>
     {{- else }}
-    <h3>Publications</h3>
+    <h3>Publications <span class="pub-legend">(* equal contribution)</span></h3>
     {{- end }}
     <a class="section-more-link" href="{{ "pubs/" | relURL }}">All Publications &rarr;</a>
   </div>

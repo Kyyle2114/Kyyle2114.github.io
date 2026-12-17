@@ -5,7 +5,7 @@ experience:
     roles:
       - title: Spatial Transcriptomics Research Engineer Intern
         date: Jun 2026 – Present
-        desc: Working on computational pathology and spatial transcriptomics.
+        desc: Developed a measurement-aware observation model for platform, slide, and count-noise variability in multi-platform H&E-to-ST prediction.
 
   - org: Yonsei University — Medical Imaging and Computer Vision (MICV) Lab
     url: https://micv.yonsei.ac.kr/home
